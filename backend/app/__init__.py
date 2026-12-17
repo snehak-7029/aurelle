@@ -1,0 +1,1 @@
+"""AtelierAI FastAPI backend package."""
